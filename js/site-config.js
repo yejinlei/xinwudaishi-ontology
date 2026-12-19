@@ -30,8 +30,8 @@ window.SITE = {
       "世家"
     ],
     [
-      "juan",
-      "卷"
+      "liezhuan",
+      "列传"
     ]
   ],
   "chapterWord": "篇",
